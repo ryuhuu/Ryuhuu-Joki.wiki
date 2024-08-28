@@ -1,3 +1,6 @@
 ![maxresdefault](https://github.com/user-attachments/assets/d63de7cf-1364-4bc2-a61b-36f5c2feb486)
 
-# Penjoki handal Ryuhuu
+# Penjoki/ Pilot International GAME ONLINE Ryuhuu
+- IDR = Dana, Ovo, ShoppePay, Gojek, Virgo, QRIS (maintenance), Bank Mandiri, Bank Jago
+- Cryptocurrency = Binance
+- DOLLAR = Paypal, Ko-fi, Boosty
