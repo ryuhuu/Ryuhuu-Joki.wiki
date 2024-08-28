@@ -2,6 +2,7 @@
 
 # Penjoki/ Pilot International GAME ONLINE Ryuhuu
 ## Accept Payment
-- IDR = Dana, Ovo, ShoppePay, Gojek, Virgo, QRIS (maintenance), Bank Mandiri, Bank Jago
+- E-Wallet = Dana, Ovo, ShoppePay, Gojek, Virgo, QRIS (maintenance)
+- Bank/ VISA = Bank Mandiri, Bank Jago
 - Cryptocurrency = Binance
 - DOLLAR = Paypal, Ko-fi, Boosty
