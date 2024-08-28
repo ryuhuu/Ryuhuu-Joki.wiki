@@ -6,7 +6,7 @@
 > ❌ = Tutup sementara
 
 ## Harga Joki Cheat
-- Genshin Impact ✔
+- [Genshin Impact](https://github.com/ryuhuu/Ryuhuu-Joki/wiki/List-Harga-Genshin-C) ✔
 
 - Honkai Star Rail ❌
 
