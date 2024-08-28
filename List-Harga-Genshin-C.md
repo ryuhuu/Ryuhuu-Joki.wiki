@@ -41,7 +41,7 @@
 > - Bonus Achievement RANDOM ( Jika masih ada )
 > - Free Looting Oculus/ Oculi
 > - Free Open Teleport
-> - Free Level Up Pohon Region
+> - Free Level Up Pohon Region*
 > - Dikerjakan Menggunakan Pertamax
 > - Pengerjaan di Usahakan Secepatnya
 > - Harga Belum Termasuk Quest World yg Dibutuhkan
