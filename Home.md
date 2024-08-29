@@ -6,13 +6,13 @@
 > ❌ = Tutup sementara
 
 ## Harga Joki Cheat / Pilot with Krp PERTAMAX
-### - IDR
+###  IDR
 - [Genshin Impact](https://github.com/ryuhuu/Ryuhuu-Joki/wiki/List-Harga-Genshin-C) ✔
 
 - Honkai Star Rail ❌
 
 - Wuthering Waves ❌
-### - IDR
+###  Dollar/ USDT/ ETC
 - [Genshin Impact](https://github.com/ryuhuu/Ryuhuu-Joki/wiki/List-Harga-Genshin-C) ✔
 
 - Honkai Star Rail ❌
