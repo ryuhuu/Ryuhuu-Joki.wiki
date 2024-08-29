@@ -1,6 +1,8 @@
 > [!IMPORTANT]
-> Untuk pembelian/ order joki 200k keatas akan mendapat benefit lainnya, seperti
-> - 
+> ### Untuk pembelian/ order joki 200k keatas akan mendapat benefit lainnya, seperti
+> - Pengerjaan lebih cepat*
+> - Free bonus lainnya (Random)
+> -
 
 # 🌍 Explore Tevyat
 
