@@ -2,8 +2,8 @@
 > ### Untuk pembelian/ order joki 200k keatas akan mendapat benefit lainnya, seperti
 > - Pengerjaan lebih cepat*
 > - Free bonus lainnya (Random)
-> -
-
+> - Akan masuk dalam Postingan Pembelian/ Testi - [Ryuhuu's Customers
+](https://github.com/ryuhuu/Ryuhuu-Joki/wiki/List-Harga-Genshin-IDR)
 # 🌍 Explore Tevyat
 
  ## 🔍 Dari 0%-50% Joki ke 100%
