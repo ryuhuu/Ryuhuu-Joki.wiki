@@ -3,7 +3,7 @@
 > [!NOTE]
 > ✔ = OPEN
 >
-> ❌ = Tutup sementara
+> ❌ = Tutup sementara/ Temporarily Closed
 
 ## Harga Joki Cheat / Pilot with Krp PERTAMAX
 ###  IDR
