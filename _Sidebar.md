@@ -10,4 +10,4 @@
 ## DM me (Ryuhuu) for payment
 
 ***
-# Testi/ Buyers ??? Check at here - Ryuhuu's Customers
+# Testi/ Buyers ??? Check at here - [Ryuhuu's Customers](https://github.com/ryuhuu/Ryuhuu-Joki/wiki/Ryuhuu's-Customers)
