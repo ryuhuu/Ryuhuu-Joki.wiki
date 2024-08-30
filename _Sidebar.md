@@ -7,4 +7,7 @@
 - Crypto = Binance
 - ETC = [Ryuhuu Sociabuzz](https://sociabuzz.com/ryuhuu/tribe)
 
-# DM me (Ryuhuu) for payment
+## DM me (Ryuhuu) for payment
+
+***
+# Testi/ Buyers
