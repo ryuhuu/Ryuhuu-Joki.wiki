@@ -7,7 +7,7 @@
 
 ## Harga Joki Cheat / Pilot with Krp PERTAMAX
 ###  IDR
-- [Genshin Impact](https://github.com/ryuhuu/Ryuhuu-Joki/wiki/List-Harga-Genshin-C) ✔
+- [Genshin Impact](https://github.com/ryuhuu/Ryuhuu-Joki/wiki/List-Harga-Genshin-IDR) ✔
 
 - Honkai Star Rail ❌
 
