@@ -1,8 +1,8 @@
 ![maxresdefault](https://github.com/user-attachments/assets/d63de7cf-1364-4bc2-a61b-36f5c2feb486)
 
-# Penjoki/ Pilot International GAME ONLINE Ryuhuu
+# Penjoki/ Pilot GAME ONLINE Ryuhuu
 ## Accept Payment
-- IDR = Dana, Ovo, ShoppePay, Gojek, Virgo, Bank Mandiri, Bank Jago, QRIS (maintenance)
+- IDR = Dana, Ovo, ShoppePay, Gopay, Virgo, Bank Mandiri, Bank Jago, QRIS (maintenance)
 - DOLLAR = Paypal, Ko-fi, Skrill, Boosty
 - Crypto = Binance
 - ETC = [Ryuhuu Sociabuzz](https://sociabuzz.com/ryuhuu/tribe)
