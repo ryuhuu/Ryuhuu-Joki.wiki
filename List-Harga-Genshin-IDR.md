@@ -37,7 +37,7 @@
 > [!TIP]
 > # Info Joki Explore
 > - Harga 1 Region
-> - Untuk orderan 1 Area akan dikenakan 15k/Area
+> - Untuk orderan 1 Area akan dikenakan 20k/Area
 > - Free Daily Mission Selama Joki
 > - Bonus Achievement RANDOM ( Jika masih ada )
 > - Free Looting Oculus/ Oculi
