@@ -8,6 +8,7 @@
 > # New Region
 > - Natlan 0%-50% joki ke 100% = 70k
 > - Natlan 51-89% joki ke 100% = 45k
+> - Pyroculus = 15k
 
  ## 🔍 Dari 0%-50% Joki ke 100%
 > [!NOTE]
