@@ -34,7 +34,7 @@
 >  - Send photos, and get the lowest price!!!
 
 > [!TIP]
-> # Info Joki Explore
+> # Information Pilot Explore
 > - Price for 1 Region
 > - For pilot 1 Area will be charged at $2/Area
 > - Free Daily Mission during pilot
@@ -42,7 +42,7 @@
 > - Free Looting Oculus/ Oculi
 > - Free Open Teleport
 > - Free Level Up Three Region*
-> - Pilot with Pertamax
+> - Pilot with Pertamax Krp
 > - Workmanship is tried as soon as possible*
 > - For the price above does not include the world quest required
 > - Looting Material Random
@@ -59,39 +59,39 @@
 - Lumenspar 82 =  $1
 ---
 # 🌻 Quest
- - Archon Quest = $1/ Act
- - Quest Karakter = $1
+ - Archon Quest = $2/ Act
+ - Quest Character = $3
  - Hangout = $3
- - World Quest = $0,5
+ - World Quest = $1
  - World Quest Explore = $5
- - Event Limited (Pendek) = $2
- - Event Limited (Panjang) = $5
+ - Event Limited (Short) = $2
+ - Event Limited (Long) = $5
 ---
 ## 🛠 Build Karakter
 -  Spam Boss Ascend = $2
 -  Spam  Domain Talent = $2
 -  Spam Domain Artefak = $2
 -  Spam  Domain Ascend Weapon = $2
--  Looting Material = $1
+-  Looting Material = $2
 > [!NOTE]
 > - Spam sepuasnya
 > - Disarankan menggunakan frasin yg cukup
 ---
 # ⚔ Spirall Full Star
-- Floor 1-12 = 4,5
-- Floor 9-12 = 3
-- 1 Floor = 1
+- Floor 1-12 = $5
+- Floor 9-12 = $3
+- 1 Floor = $1
 > [!NOTE]
-> Result normal tidak BRUTAL
+> Normal results are not suspicious
 ---
 # ⚔ Imaginarium Theater (Konten EndGAME kalo belum terbuka = ngga bisa joki)
-- Easy Mode (3 Act) = 5k
-- Normal Mode (6 Act) = 10k
-- Hard Mode (8 Act) = 15k
+- Easy Mode (3 Act) = $2
+- Normal Mode (6 Act) = $4
+- Hard Mode (8 Act) = $6
 > [!NOTE]
-> Result normal tidak BRUTAL
+> Normal results are not suspicious
 ---
 # 🎣 Weapon Mancing (1 Unit)
-- Weapon + R5 = 35k
-- Only Weapon = 15k
-- R5 = 25k
+- Weapon + R5 = $7
+- Only Weapon = $4
+- R5 = $3
