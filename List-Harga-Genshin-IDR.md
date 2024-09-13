@@ -4,6 +4,10 @@
 > - Free bonus lainnya (Random)
 > - Akan masuk dalam Postingan Pembelian/ Testi - [Ryuhuu's Customers](https://github.com/ryuhuu/Ryuhuu-Joki/wiki/Ryuhuu's-Customers)
 # 🌍 Explore Tevyat
+> [!CAUTION]
+> # New Region
+> - Natlan 0%-50% joki ke 100% = 70k
+> - Natlan 51-89% joki ke 100% = 45k
 
  ## 🔍 Dari 0%-50% Joki ke 100%
 > [!NOTE]
@@ -17,7 +21,7 @@
 >  - Underground Chasm = 20k
 >  - Sea of Bygone Eras = 20k
 
- ## 🔍 Dari 50%-89% Joki ke 100%
+ ## 🔍 Dari 51%-89% Joki ke 100%
 > [!NOTE]
 > - Mondstads (Bonus Dragonspine) = 25k
 > - Liyue (Bonus Chasm Atas) = 35k
