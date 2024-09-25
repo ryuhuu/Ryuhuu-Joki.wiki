@@ -13,7 +13,7 @@
 
 - Wuthering Waves ❌
 ###  Dollar/ USDT/ ETC
-- [Genshin Impact](https://github.com/ryuhuu/Ryuhuu-Joki/wiki/List-Harga-Genshin-C) ✔
+- [Genshin Impact](https://github.com/ryuhuu/Ryuhuu-Joki/wiki/Price-Dollar-Genshin-Impact) ✔
 
 - Honkai Star Rail ❌
 
