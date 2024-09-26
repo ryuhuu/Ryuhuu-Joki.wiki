@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> ### For purchases over 20 dollars, will get benefits 
+> ### For purchases over 30 dollars, will get benefits 
 > - Faster workmanship*
 > - Free other bonuses (Random)
 # 🌍 Explore Tevyat
@@ -11,6 +11,7 @@
 >  - Inazuma = $7
 >  - Sumeru = $15
 >  - Fontaine (Free Explore Nostoi Region) = $9,5
+>  - Natlan = $7
 >  - Chenyu Vale = $5
 >  - Enkanomiya = $3,5
 >  - Underground Chasm = $3,5
@@ -23,6 +24,7 @@
 > - Inazuma = $5
 > - Sumeru = $9,5
 > - Fontaine (Free Explore Nostoi Region) = $6
+> - Natlan = $5,5
 > - Chenyu Vale = $3,5
 > - Enkanomiya = $3
 > - Underground Chasm = $3
@@ -74,8 +76,8 @@
 -  Spam  Domain Ascend Weapon = $2
 -  Looting Material = $2
 > [!NOTE]
-> - Spam sepuasnya
-> - Disarankan menggunakan frasin yg cukup
+> - All-you-can-spam
+> - use fragile Resin
 ---
 # ⚔ Spirall Full Star
 - Floor 1-12 = $5
@@ -84,7 +86,7 @@
 > [!NOTE]
 > Normal results are not suspicious
 ---
-# ⚔ Imaginarium Theater (Konten EndGAME kalo belum terbuka = ngga bisa joki)
+# ⚔ Imaginarium Theater (EndGAME if not open = cant order)
 - Easy Mode (3 Act) = $2
 - Normal Mode (6 Act) = $4
 - Hard Mode (8 Act) = $6
